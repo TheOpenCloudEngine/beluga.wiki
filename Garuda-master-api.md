@@ -116,7 +116,7 @@ HTTP/1.1 200 OK
 ```
 
 #### 3. 클러스터 리스트
-```GET ```/v1/clusters```
+```GET /v1/clusters```
 
 결과
 ```
@@ -142,8 +142,9 @@ HTTP/1.1 200 OK
 }
 ```
 
-#### 4 클러스터 변경
-```POST /v1/clusters/<클러스터ID>/actions```
+#### 4. 클러스터 변경
+```POST /v1/clusters/<클러스터ID>/actions/<액션타입>```
+
 수정, 삭제등의 작업을 수행한다.
 
 ##### 액션타입 :
@@ -152,7 +153,8 @@ HTTP/1.1 200 OK
 * ```resize``` : 작업서버갯수 조정 
 * ```retype``` : 서버사양 조정
 
-##### 4.1 delete
+##### 4.1. 클러스터 삭제
+```POST /v1/clusters/<클러스터ID>/actions/delete```
 
 ##### 파라미터
 ```
@@ -176,7 +178,8 @@ status: 201 Created
 }
 ```
 
-##### 4.2 rename
+##### 4.2. 클러스터 이름변경
+```POST /v1/clusters/<클러스터ID>/actions/rename```
 
 ##### 파라미터 
 ```
@@ -201,7 +204,8 @@ status: 201 Created
 }
 ```
 
-##### 4.3 resize
+##### 4.3. 작업서버갯수 조정
+```POST /v1/clusters/<클러스터ID>/actions/resize```
 
 ##### 파라미터
 ```
@@ -226,7 +230,8 @@ status: 201 Created
 }
 ```
 
-##### 4.4  retype
+##### 4.4. 서버사양 조정
+```POST /v1/clusters/<클러스터ID>/actions/retype```
 
 ##### 파라미터
 ```
