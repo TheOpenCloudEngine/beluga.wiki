@@ -33,21 +33,21 @@ REST API 액션처리
 
 ##### 파라미터
 
-* id : 클러스터 ID
+* ```id``` : 클러스터 ID
 
-* name : 클러스터 이름
+* ```name``` : 클러스터 이름
 
-* iaas_type : IaaS타입. 값: OpenStack, AWS, DigitalOcean 등..
+* ```iaas_type``` : IaaS타입. 값: OpenStack, AWS, DigitalOcean 등..
 
-* region : IaaS제공자에서 지원하는 데이터센터 지역. OpenStack과 같이 사내인프라의 경우 local를 사용하고, AWS의 경우는 Tokyo, Oregon등으로 사용. 각 제공자의 API호출을 통해 리스트를 받아온다.
+* ```region``` : IaaS제공자에서 지원하는 데이터센터 지역. OpenStack과 같이 사내인프라의 경우 local를 사용하고, AWS의 경우는 Tokyo, Oregon등으로 사용. 각 제공자의 API호출을 통해 리스트를 받아온다.
 
-* work_instance_type : 작업인스턴스 유형. 생성목적에 따라서 인스턴스는 고사양 또는 저사양으로 선택할수 있다. 제공자의 API를 통해 인스턴스 타입 리스트를 받아온다. 예) 1GB/1CPU 30GB SSD
+* ```work_instance_type``` : 작업인스턴스 유형. 생성목적에 따라서 인스턴스는 고사양 또는 저사양으로 선택할수 있다. 제공자의 API를 통해 인스턴스 타입 리스트를 받아온다. 예) 1GB/1CPU 30GB SSD
 
-* work_instance_size : 작업인스턴스 갯수. 마스터인스턴스 갯수는 정해져있으나, 작업용은 관리자의 선택에 따라 갯수조절이 가능하다. 
+* ```work_instance_size``` : 작업인스턴스 갯수. 마스터인스턴스 갯수는 정해져있으나, 작업용은 관리자의 선택에 따라 갯수조절이 가능하다. 
 
-* image : vm에 설치될 이미지. 모든 이미지는 미리 Snapshot으로 만들어두고 사용하는 것이 효율적으므로, 이 옵션은 삭제고려대상. 예) Ubuntu14.04 x64
+* ```image``` : vm에 설치될 이미지. 모든 이미지는 미리 Snapshot으로 만들어두고 사용하는 것이 효율적으므로, 이 옵션은 삭제고려대상. 예) Ubuntu14.04 x64
 
-* ssh_key : 자신의 ~/.ssh/id_rsa.pub의 키이다. 각 vm접근은 아이디, 패스워드가 아닌 ssh 키로 접근하게 하여 이때 기본적으로 사용할 ssh키를 전달하여, 모든 vm의 authorized_key에 입력되게 한다.
+* ```ssh_key``` : 자신의 ~/.ssh/id_rsa.pub의 키이다. 각 vm접근은 아이디, 패스워드가 아닌 ssh 키로 접근하게 하여 이때 기본적으로 사용할 ssh키를 전달하여, 모든 vm의 authorized_key에 입력되게 한다.
 
 ##### 결과
 ```
@@ -250,4 +250,3 @@ status: 201 Created
   }
 }
 ```
-
