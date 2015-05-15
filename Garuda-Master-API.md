@@ -10,7 +10,7 @@ REST API 액션처리
 각 요청에 대해 Action ID를 부여하여 먼저 리턴한뒤, 지속적으로 해당 Action ID를 조회하여 상태를 확인하는 방법을 사용한다.
 
 #### 조회 URI
-```GET /v1/<리소스>/actions/<액션ID>```
+```GET /v1/<리소스ID>/actions/<액션ID>```
 
 ##### 결과
 ```
@@ -53,16 +53,16 @@ REST API 액션처리
 ```
 HTTP/1.1 200 OK
  {
-     “cluster” : {
-          “id” :  .. ,
-          “name” : … ,
-          “iaas_type” : … ,
-          “region” : … ,
-          “work_instance_type” : … ,
-          “work_instance_size” : … ,
-          “image” : .. ,
-          “ssh_key” : … ,
-          “created_at” : ...
+     "cluster" : {
+          "id" :  .. ,
+          "name" : … ,
+          "iaas_type" : … ,
+          "region" : … ,
+          "work_instance_type" : … ,
+          "work_instance_size" : … ,
+          "image" : .. ,
+          "ssh_key" : … ,
+          "created_at" : ...
      }
  } 
 ```
@@ -74,41 +74,41 @@ HTTP/1.1 200 OK
 ```
 HTTP/1.1 200 OK
  {
-     “cluster” : {
-          “id” :  .. ,
-          “name” : … ,
-          “iaas_type” : … ,
-          “region” : … ,
-          “work_instance_type” : … ,
-          “work_instance_size” : … ,
-          “image” : .. ,
-          “ssh_key” : … ,
-          “created_at” : ...
+     "cluster" : {
+          "id" :  .. ,
+          "name" : … ,
+          "iaas_type" : … ,
+          "region" : … ,
+          "work_instance_type" : … ,
+          "work_instance_size" : … ,
+          "image" : .. ,
+          "ssh_key" : … ,
+          "created_at" : ...
      },
-     “instances”: {
-          “load_balancer" : [
+     "instances": {
+          "load_balancer" : [
                {
-                    “id” : “dev-lb-1”,
-                    “ip_address” : “10.0.1.50”,
-                    “memory” : 1024,
-                    “vcpus” : 1,
-                    “disk” : 30,
-                    “status” : “active”,
-                    “image” : “ubuntu 14.04 x64 vmlinuz-3.13.0-37-generic”,
-                    “created_at” : ”2014-11-14T16:36:31Z”,
-                    “region” : “local"
+                    "id" : "dev-lb-1",
+                    "ip_address" : "10.0.1.50",
+                    "memory" : 1024,
+                    "vcpus" : 1,
+                    "disk" : 30,
+                    "status" : "active",
+                    "image" : "ubuntu 14.04 x64 vmlinuz-3.13.0-37-generic",
+                    "created_at" : "2014-11-14T16:36:31Z",
+                    "region" : "local"
                }
           ],
-          “db” : [
+          "db" : [
 
           ],     
-          “registry” : [
+          "registry" : [
 
           ],
-          “master” : [
+          "master" : [
 
           ],
-          “worker” : [
+          "worker" : [
 
           ],
      }
@@ -121,19 +121,19 @@ HTTP/1.1 200 OK
 결과
 ```
 {
-     “clusters” : [ 
+     "clusters" : [ 
         {
-          “id” :  .. ,
-          “name” : … ,
-          “iaas_type” : … ,
-          “region” : … ,
-          “work_instance_type” : … ,
-          “work_instance_size” : … ,
-          “image” : .. ,
-          “ssh_key” : … ,
-          “created_at” : ...
+          "id" :  .. ,
+          "name" : … ,
+          "iaas_type" : … ,
+          "region" : … ,
+          "work_instance_type" : … ,
+          "work_instance_size" : … ,
+          "image" : .. ,
+          "ssh_key" : … ,
+          "created_at" : ...
         },
-        “instances”: {
+        "instances": {
              …..
         },
 
@@ -159,7 +159,7 @@ HTTP/1.1 200 OK
 ##### 파라미터
 ```
 {
-     “type” : “delete"
+     "type" : "delete"
 }
 ```
 
@@ -184,8 +184,8 @@ status: 201 Created
 ##### 파라미터 
 ```
 {
-     “type” : “rename"
-     “name”: <이름>
+     "type" : "rename"
+     "name": <이름>
 }
 ```
 
@@ -210,8 +210,8 @@ status: 201 Created
 ##### 파라미터
 ```
 {
-     “type” : “resize”,
-     “work_instance_size” : <갯수>
+     "type" : "resize",
+     "work_instance_size" : <갯수>
 }
 ```
 
@@ -236,8 +236,8 @@ status: 201 Created
 ##### 파라미터
 ```
 {
-     “type” : “retype”,
-     “work_instance_type” : <타입>
+     "type" : "retype",
+     "work_instance_type" : <타입>
 }
 ```
 
