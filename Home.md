@@ -1,6 +1,6 @@
 #  Beluga / Garuda PaaS
 
-## Docker 기반 분산 시스템 강의
+## 클라우드 컴퓨팅 및 Docker 기반 분산 시스템 강의
 ### 이론: 
 1. https://www.slideshare.net/secret/2WQ6Rm1cfvEQGc
 
@@ -11,3 +11,13 @@
 1. 마라톤 교재- https://github.com/TheOpenCloudEngine/beluga/blob/dev-ops/docs/training-marathon.md
 1. Haproxy 교재 - https://github.com/TheOpenCloudEngine/beluga/blob/dev-ops/docs/training-proxy.md
 1. 밸루가 교재 - https://github.com/TheOpenCloudEngine/beluga/tree/dev-ops
+
+### 설치관련:
+1. JDK 설치
+http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+
+1. Apache maven 설치
+https://maven.apache.org/download.cgi 의 Files 에서 binary zip 이나 tar를 다운로드 후 압축해제 후, Path 설정을 <압축해제폴더>/bin 을 추가
+
+1. Cloud Foundry CLI 설치
+https://github.com/cloudfoundry/cli/releases
