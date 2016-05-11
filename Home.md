@@ -21,3 +21,6 @@
 
 1. Cloud Foundry CLI 설치
  https://github.com/cloudfoundry/cli/releases
+
+1. 샘플코드 설치
+https://github.com/TheOpenCloudEngine/beluga/raw/master/jinyoungapp.zip
