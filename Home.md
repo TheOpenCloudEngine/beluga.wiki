@@ -26,5 +26,5 @@
 https://github.com/TheOpenCloudEngine/beluga/raw/master/jinyoungapp.zip
 
 1. 빌드 명령: 
-        cd jinyoungapp <-- 압축을 푼 위치 (이 속에 pom.xml 이 있어야 함)
-        mvn package
+>         cd jinyoungapp <-- 압축을 푼 위치 (이 속에 pom.xml 이 있어야 함)
+>         mvn package
