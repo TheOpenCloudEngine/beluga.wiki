@@ -66,3 +66,17 @@ sudo docker run hello-world
 
 
 ```
+
+## Docker swarm
+
+### 오버레이 네트워크 트래픽을 사용할 경우 디폴트 포트
+
+Open protocols and ports between the hosts
+The following ports must be available. On some systems, these ports are open by default.
+
+TCP port 2377 for cluster management communications
+TCP and UDP port 7946 for communication among nodes
+UDP port 4789 for overlay network traffic
+If you are planning on creating an overlay network with encryption (--opt encrypted), you will also need to ensure ip protocol 50 (ESP) traffic is allowed.
+
+
