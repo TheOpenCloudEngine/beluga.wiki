@@ -1,0 +1,21 @@
+
+### 설치관련:
+1. JDK 설치
+ http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+
+1. Apache maven 설치
+ https://maven.apache.org/download.cgi 의 Files 에서 binary zip 이나 tar를 다운로드 후 압축해제 후, Path 설정을 <압축해제폴더>/bin 을 추가
+
+1. Cloud Foundry CLI 설치
+ https://github.com/cloudfoundry/cli/releases
+
+1. 샘플코드 설치
+https://github.com/TheOpenCloudEngine/beluga/raw/master/jinyoungapp.zip
+
+1. 빌드 명령: 
+>         cd jinyoungapp <-- 압축을 푼 위치 (이 속에 pom.xml 이 있어야 함)
+>         mvn package
+
+1. CF 명령:
+
+> cf push spring-music-jjy -i 1 -m 512M -n spring-music-jjy -p spring-music.war
