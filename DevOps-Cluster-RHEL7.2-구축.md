@@ -23,6 +23,32 @@
       - [Marathon-LB for Externally Load Balanced App](#Bootstrap node)
       - [Marathon-LB for Internal and External Load Balancing](#Bootstrap node)
       - [Marathon-LB Reference](#Bootstrap node)
+   - [Mesos-DNS](#system-requirements)
+      - [Service Naming](#Bootstrap node)
+      - [Mesos DNS API](#Bootstrap node)
+
+- 클러스터 관리
+  - 마스터 추가
+  - 에이전트 추가
+  - 마스터, 에이전트 삭제
+  - 아이피 변경
+
+
+- 서비스 무정지 배포 시나리오
+- 서비스 무정지 롤백 시나리오
+- 클러스터 Rest api authentication
+- 통합 인증 요소
+- DC OS Oauth0 => 로그인 워크어라운드 JWT Token
+
+
+
+
+
+
+
+
+
+
 
 
 
