@@ -1,8 +1,8 @@
 # DevOps Container RHEL7.2 구축
 
-# DC/OS
- - [DCOS install](#dcos-install)
-   - [System Requirements](#system-requirements)
+ - [DC/OS Overview](#dcos-overview)
+ - [DC/OS install](#dcos-install)
+   - [Hardware Prerequisites](#hardware-prerequisites)
       - [Bootstrap node](#bootstrap-node)
       - [Master node](#master-node)
       - [Agent nodes](#agent-nodes)
@@ -22,34 +22,50 @@
  - [Networking](#networking)
    - [Marathon-LB](#marathon-lb)
       - [Installing and Customizing](#installing-and-customizing)
-      - [Marathon-LB for Externally Load Balanced App](#Bootstrap node)
-      - [Marathon-LB for Internal and External Load Balancing](#Bootstrap node)
-      - [Marathon-LB Reference](#Bootstrap node)
-   - [Mesos-DNS](#system-requirements)
-      - [Service Naming](#Bootstrap node)
-      - [Mesos DNS API](#Bootstrap node)
+      - [Marathon-LB for Externally Load Balanced App](#marathon-lb-for-externally-load-balanced-app)
+      - [Marathon-LB for Internal and External Load Balancing](#marathon-lb-for-internal-and-external-load-balancing)
+      - [Marathon-LB Reference](#marathon-lb-reference)
+   - [Mesos-DNS](#mesos-dns)
+      - [Service Naming](#service-naming)
+      - [Mesos DNS API](#mesos-dns-api)
+ - [Administering Clusters](#administering-clusters)
+   - [Scale Master Nodes](#scale-master-nodes)
+   - [Adding Agent Node](#adding-agent-node)
+   - [Remove Agent Node](#remove-agent-node)
+   - [IP Change](#ip-change)
 
-- 클러스터 관리
-  - 마스터 추가
-  - 에이전트 추가
-  - 마스터, 에이전트 삭제
-  - 아이피 변경
+# DC/OS Overview
 
+DC/OS (데이터 센터 운영 체제)는 Apache Mesos 분산 시스템 커널을 기반으로하는 오픈 소스 분산 운영 체제입니다. 
 
-- 서비스 무정지 배포 시나리오
-- 서비스 무정지 롤백 시나리오
-- 클러스터 Rest api authentication
-- 통합 인증 요소
-- DC OS Oauth0 => 로그인 워크어라운드 JWT Token
+DC/OS 는 단일 인터페이스에서 클라우드 또는 사내 구축 환경의 여러 시스템을 관리합니다. 
 
-- eureka , zuul 로컬 과정
-- gitlab 설치, ci 러너 등록, Dockerfile, yml 작성.
+DC/OS 는 컨테이너, 분산 서비스 및 레거시 응용 프로그램(하둡 포함) 을 해당 컴퓨터에 배포합니다.
 
+또한 네트워킹, 서비스 디버커러비, 자원관리를 제공하며, DNS 를 통해 서비스간의 통신을 지원합니다. 
 
-
+![](images/dcos/dcos-architecture-layers.png)![](images/dcos/dcos-architecture-layers.png)
 
 
+# DC/OS install
 
+본 문서는 DC/OS 를 RHEL7.2 이상, CentOS 7 이상 에서 구축하고 노드를 관리하는 법에 대해 기술합니다.
+
+
+## Hardware Prerequisites
+
+하나의 부트 스트랩 노드, 홀수 개의 메소스 마스터 노드 및 임의의 수의 메소스 에이전트 노드가 있어야합니다.
+
+### Bootstrap node
+
+DC / OS 설치가 실행되는 노드: 
+
+ - 2 코어, 4GB RAM, 50GB HDD 가 있는 노드 1 개.
+ - 암호화되지 않은 SSH 키. (암호화 된 SSH 는 지원되지 않음)
+ 
+SSH 키는 모든 노드에 접근할 수 있는 키여야 합니다.
+
+* 중요 : 부트 스트랩 노드는 클러스터 노드와 분리되어 있어야합니다.
 
 
 
