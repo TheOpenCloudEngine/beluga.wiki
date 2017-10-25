@@ -1,4 +1,4 @@
-# DevOps Cluster RHEL7.2 구축
+# DevOps Container RHEL7.2 구축
  - [DCOS install](#dcos-install)
    - [System Requirements](#system-requirements)
       - [Bootstrap node](#Bootstrap node)
