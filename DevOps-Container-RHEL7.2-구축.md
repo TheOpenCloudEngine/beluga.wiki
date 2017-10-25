@@ -40,6 +40,9 @@
 - 통합 인증 요소
 - DC OS Oauth0 => 로그인 워크어라운드 JWT Token
 
+- eureka , zuul 로컬 과정
+- gitlab 설치, ci 러너 등록, Dockerfile, yml 작성.
+
 
 
 
